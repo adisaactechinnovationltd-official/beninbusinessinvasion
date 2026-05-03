@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register | BBI 2026</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style/main.css">
+
+<script src="https://js.paystack.co/v1/inline.js"></script>
+
+<style>
+.reg-container {
+    max-width: 600px;
+    margin: 120px auto;
+    padding: 40px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+}
+.form-group { margin-bottom: 20px; }
+.form-group label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-family: 'Manrope';
+}
+.btn {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    background: #14213d;
+    color: #fff;
+    font-weight: 700;
+    border-radius: 10px;
+    cursor: pointer;
+}
+#payment-msg {
+    margin-top: 15px;
+    text-align: center;
+    font-weight: 600;
+}
+</style>
+</head>
+
+<body>
+
+<div class="reg-container">
+
+    <div class="reg-header">
+        <h2>Complete Registration</h2>
+        <p>Secure your seat at BBI 2026</p>
+    </div>
+
+    <form id="registrationForm">
+
+        <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" id="name" required>
+        </div>
+
+        <div class="form-group">
+            <label>Email</label>
+            <input type="email" id="email" required>
+        </div>
+
+        <div class="form-group">
+            <label>Phone</label>
+            <input type="text" id="phone" required>
+        </div>
+
+        <div class="form-group">
+            <label>Ticket Type</label>
+            <select id="ticket">
+                <option value="Regular">Regular - ₦20,000</option>
+                <option value="Standard">Standard - ₦30,000</option>
+                <option value="Executive">Executive - ₦50,000</option>
+                <option value="Corporate">Corporate - ₦170,000</option>
+            </select>
+        </div>
+
+        <button type="submit" class="btn">Proceed to Payment</button>
+
+    </form>
+
+    <p id="payment-msg"></p>
+
+</div>
+
+<script src="js/register.js"></script>
+
+</body>
+</html>
